@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "total_rows": 209526,
+    "train": 126975,
+    "validation": 45193,
+    "test": 37358,
+    "features": 32,
+    "classes": [
+      "NORMAL",
+      "FALL",
+      "STATIONARY",
+      "LYING"
+    ]
+  },
+  "model": {
+    "name": "PyTorch ANN / MLP",
+    "architecture": "32 \u2192 64 \u2192 32 \u2192 4",
+    "dropout": 0.2,
+    "best_epoch": 16,
+    "best_val_macro_f1": 0.664,
+    "fall_recall_validation": 0.775
+  },
+  "confusion_matrix": [
+    [
+      20000,
+      3057,
+      1,
+      6
+    ],
+    [
+      3595,
+      9905,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      713,
+      71
+    ],
+    [
+      1,
+      0,
+      301,
+      123
+    ]
+  ]
+}
